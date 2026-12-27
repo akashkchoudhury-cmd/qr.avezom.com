@@ -1,0 +1,15 @@
+# macOS / Windows metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local environment / logs
+.env
+.env.*
+*.log

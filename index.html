@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free QR Code Generator | Create Custom QR Codes Online | Avezom QR</title>
+  <meta name="description" content="Create free QR codes for websites, Wi-Fi, contacts, messages and more. Customize colors and download your QR code with Avezom QR.">
+  <meta name="theme-color" content="#6D28D9">
+  <link rel="canonical" href="https://qr.avezom.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Avezom QR">
+  <meta property="og:title" content="Free QR Code Generator | Create Custom QR Codes Online | Avezom QR">
+  <meta property="og:description" content="Create free QR codes for websites, Wi-Fi, contacts, messages and more. Customize colors and download your QR code locally in your browser.">
+  <meta property="og:url" content="https://qr.avezom.com/">
+  <meta property="og:image" content="https://qr.avezom.com/assets/images/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free QR Code Generator | Avezom QR">
+  <meta name="twitter:description" content="Create free QR codes for websites, Wi-Fi, contacts, messages and more — generated privately right in your browser.">
+  <meta name="twitter:image" content="https://qr.avezom.com/assets/images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Avezom QR",
+        "url": "https://qr.avezom.com/",
+        "description": "Free browser-based QR code generator for websites, plain text, Wi-Fi, vCard contacts, email, phone, SMS, WhatsApp, locations, and calendar events.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "Avezom", "url": "https://avezom.com" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What is a QR code?", "acceptedAnswer": { "@type": "Answer", "text": "A QR (Quick Response) code is a two-dimensional barcode that stores information such as a web link, Wi-Fi credentials, plain text, or contact details so smartphone cameras and scanner apps can read it quickly." } },
+          { "@type": "Question", "name": "How do I create a QR code?", "acceptedAnswer": { "@type": "Answer", "text": "Choose a QR type in the generator, fill in your information, optionally adjust colors, size, margin, and error correction, click Generate QR Code, test it with a phone camera, and download it as PNG or SVG." } },
+          { "@type": "Question", "name": "Is Avezom QR free to use?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Avezom QR is completely free to use for creating and downloading static QR codes in PNG and SVG formats." } },
+          { "@type": "Question", "name": "Do I need to create an account?", "acceptedAnswer": { "@type": "Answer", "text": "No. There is no signup, login, or account required. You can generate and download QR codes right away." } },
+          { "@type": "Question", "name": "Do static QR codes expire?", "acceptedAnswer": { "@type": "Answer", "text": "No. A static QR code does not expire by itself because your information is encoded directly inside the pattern. However, a linked website, email address, phone number, or external service can still change or become unavailable." } },
+          { "@type": "Question", "name": "Can I create a Wi-Fi QR code?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Select the Wi-Fi tab, enter your network name (SSID), choose the security type, add the password if needed, and mark whether the network is hidden." } },
+          { "@type": "Question", "name": "Can I change the QR code color?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can pick custom foreground and background colors or choose from presets. Always keep dark modules on a light background and verify the contrast ratio." } },
+          { "@type": "Question", "name": "Why is my QR code not scanning?", "acceptedAnswer": { "@type": "Answer", "text": "Common causes include low contrast, inverted colors, transparency over a busy surface, small margins, or glare. Reset to dark-on-white with a 4-module margin and test across devices." } },
+          { "@type": "Question", "name": "Is my information sent to a server?", "acceptedAnswer": { "@type": "Answer", "text": "No. All QR code generation runs locally inside your browser using bundled JavaScript." } },
+          { "@type": "Question", "name": "Can I use the QR code for business?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You may use generated QR codes for personal, educational, and commercial projects. Always test before printing." } },
+          { "@type": "Question", "name": "What is the difference between PNG and SVG?", "acceptedAnswer": { "@type": "Answer", "text": "PNG is a raster image made of pixels (up to 2048 px here). SVG is a scalable vector file that stays sharp at any print size." } },
+          { "@type": "Question", "name": "Can I edit the destination after creating the QR code?", "acceptedAnswer": { "@type": "Answer", "text": "No. Static QR codes encode data directly into the pattern; create a new code if your content changes." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Avezom QR Home">
+        <img class="brand-mark" src="assets/icons/avezom-qr-logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">Avezom <span>QR</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link is-active" href="#home">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
+          <span>Home</span>
+        </a>
+        <a class="nav-link" href="#generator">QR Generator</a>
+        <a class="nav-link" href="#qr-types">QR Types</a>
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#how-it-works">How It Works</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+        aria-label="Open navigation menu"
+      >
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="nav-mobile" id="mobileNav" aria-label="Mobile navigation" hidden>
+      <ul class="nav-mobile-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#generator">QR Generator</a></li>
+        <li><a href="#qr-types">QR Types</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section with Flowing Purple-Violet Waves -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <svg class="hero-wave-bg" viewBox="0 0 1440 380" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="waveG1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#A855F7" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#4C1D95" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="waveG2" x1="1" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#F0ABFC" stop-opacity="0.28"/>
+            <stop offset="100%" stop-color="#6D28D9" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,250 C280,150 560,340 940,200 C1180,115 1340,180 1440,140 L1440,380 L0,380 Z" fill="url(#waveG1)"/>
+        <path d="M0,310 C320,210 680,380 1060,240 C1240,175 1360,220 1440,195 L1440,380 L0,380 Z" fill="url(#waveG2)"/>
+        <path d="M-40,120 C220,20 480,190 820,85 C1100,0 1280,75 1480,25" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+              <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+              <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+              <path d="M14 14h3v3h-3zM20 14v3M14 20h6"/>
+            </svg>
+            <span>QR Code Generator</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            Create <span class="hero-highlight">QR Codes</span> Instantly
+          </h1>
+
+          <p class="hero-subtitle">
+            Generate free QR codes for websites, Wi-Fi, contact details, messages and more.
+          </p>
+
+          <ul class="hero-benefits" aria-label="Key benefits">
+            <li>
+              <span class="benefit-orb orb-zap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>
+              </span>
+              <span>Fast &amp; Easy</span>
+            </li>
+            <li>
+              <span class="benefit-orb orb-free" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <span>100% Free</span>
+            </li>
+            <li>
+              <span class="benefit-orb orb-lock" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              </span>
+              <span>Privacy Friendly</span>
+            </li>
+            <li>
+              <span class="benefit-orb orb-quality" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.6 5.6L21 8.5l-4.5 4.4 1.1 6.3L12 16.2 6.4 19.2l1.1-6.3L3 8.5l6.4-.9z"/></svg>
+              </span>
+              <span>High Quality</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-art-wrap">
+            <img
+              id="heroArtImg"
+              src="assets/images/hero-qr-3d.jpg"
+              alt="Decorative 3D illustration of a glossy white stylized QR tile surrounded by floating globe, Wi-Fi, and contact icon cubes. Decorative artwork only, not a scannable QR code."
+              width="840"
+              height="600"
+              decoding="async"
+            >
+          </div>
+          <span class="hero-art-caption">Decorative 3D illustration — not a scannable QR code</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overlapping 2-Column QR Generator Studio -->
+    <section class="generator-section" id="generator" aria-label="QR Code Generator Studio">
+      <div class="container">
+        <div class="generator-grid">
+          <!-- Left Card: Pastel Tabs + Form + Quick Color/Size + Generate CTA -->
+          <div class="card" id="qrFormPanel" role="tabpanel" aria-labelledby="tab-website">
+            <!-- Pastel 3D Type Tabs -->
+            <div class="type-tabs-wrap">
+              <div class="type-tabs" id="qrTypeTabs" role="tablist" aria-label="QR code types"></div>
+            </div>
+
+            <!-- Subtle active type meta -->
+            <div class="studio-active-meta">
+              <div class="studio-active-left">
+                <span class="icon-3d sm bg-violet" id="activeTypeIcon" aria-hidden="true"></span>
+                <div>
+                  <h2 class="studio-active-title" id="activeTypeTitle">Website URL</h2>
+                  <p class="studio-active-sub" id="activeTypeSubtitle">Link directly to any web page, portfolio, or menu.</p>
+                </div>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" id="formClearBtn">Clear</button>
+            </div>
+
+            <form id="qrGeneratorForm" novalidate>
+              <div class="form-stack" id="qrFormFields"></div>
+
+              <!-- Inline Quick Controls: Glossy QR Color Swatches + Segmented Size Pills -->
+              <div class="quick-controls-row">
+                <div>
+                  <div class="quick-group-label">
+                    <span>QR Color</span>
+                    <span class="contrast-pill is-good" id="contrastPill">Contrast 6.67:1</span>
+                  </div>
+                  <div class="swatch-dock" id="quickColorDock" role="group" aria-label="Quick QR color swatches"></div>
+                </div>
+
+                <div>
+                  <div class="quick-group-label">
+                    <span>Size</span>
+                  </div>
+                  <div class="size-dock" id="quickSizeDock" role="group" aria-label="QR PNG download size">
+                    <button type="button" class="size-pill" data-size="256" aria-pressed="false">256 px</button>
+                    <button type="button" class="size-pill" data-size="512" aria-pressed="true">512 px</button>
+                    <button type="button" class="size-pill" data-size="1024" aria-pressed="false">1024 px</button>
+                    <button type="button" class="size-pill" data-size="2048" aria-pressed="false">2048 px</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Validation & Info Banners -->
+              <div class="alert alert-error" id="formErrorBanner" role="alert" style="margin-top: 14px;" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 17.6A1.8 1.8 0 0 0 4 20.3h16a1.8 1.8 0 0 0 1.6-2.7L13.7 3.9a1.9 1.9 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+                <span id="formErrorText"></span>
+              </div>
+
+              <div class="alert alert-info" id="formNoticeBanner" role="status" aria-live="polite" style="margin-top: 12px;" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
+                <span id="formNoticeText"></span>
+              </div>
+
+              <div class="alert alert-warning" id="styleWarningBanner" role="alert" style="margin-top: 12px;" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 17.6A1.8 1.8 0 0 0 4 20.3h16a1.8 1.8 0 0 0 1.6-2.7L13.7 3.9a1.9 1.9 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+                <span id="styleWarningText"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-generate" id="generateBtn">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM20 14v3M14 20h6"/></svg>
+                  <span>Generate QR Code</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Advanced Customization Drawer -->
+            <details class="custom-panel" id="advancedStylePanel">
+              <summary>
+                <span class="summary-left">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"/></svg>
+                  <span>More Options: Custom Hex, Background, Error Correction &amp; Margin</span>
+                </span>
+                <svg class="summary-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+
+              <div class="custom-body">
+                <div class="color-pickers">
+                  <div class="color-control">
+                    <input type="color" id="fgColorPicker" value="#6D28D9" aria-label="Foreground color picker">
+                    <div style="min-width: 0; flex: 1;">
+                      <label for="fgColorHex" class="field-hint" style="display:block; font-weight:800;">Foreground</label>
+                      <input type="text" id="fgColorHex" class="color-hex" value="#6D28D9" maxlength="7" aria-label="Foreground hex color code">
+                    </div>
+                  </div>
+                  <div class="color-control" id="bgColorControl">
+                    <input type="color" id="bgColorPicker" value="#FFFFFF" aria-label="Background color picker">
+                    <div style="min-width: 0; flex: 1;">
+                      <label for="bgColorHex" class="field-hint" style="display:block; font-weight:800;">Background</label>
+                      <input type="text" id="bgColorHex" class="color-hex" value="#FFFFFF" maxlength="7" aria-label="Background hex color code">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <span class="field-label">Preset Combinations</span>
+                  <div class="preset-swatches" id="presetSwatches" role="group" aria-label="Color presets"></div>
+                </div>
+
+                <label class="checkbox-label" for="qrTransparentCheckbox">
+                  <input type="checkbox" id="qrTransparentCheckbox">
+                  <span>Transparent background (PNG &amp; SVG)</span>
+                </label>
+
+                <div class="form-row">
+                  <div class="field-group">
+                    <label class="field-label" for="qrSizeSelect">Download Size (PNG)</label>
+                    <select class="field-select" id="qrSizeSelect">
+                      <option value="256">256 × 256 px</option>
+                      <option value="512" selected>512 × 512 px (Recommended)</option>
+                      <option value="1024">1024 × 1024 px</option>
+                      <option value="2048">2048 × 2048 px (Print-ready)</option>
+                    </select>
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="qrEccSelect">Error Correction Level</label>
+                    <select class="field-select" id="qrEccSelect">
+                      <option value="L">L — Low (7%, highest capacity)</option>
+                      <option value="M" selected>M — Medium (15%, balanced)</option>
+                      <option value="Q">Q — Quartile (25%)</option>
+                      <option value="H">H — High (30%, densest)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <div class="field-label-row">
+                    <label class="field-label" for="qrMarginRange">Quiet-Zone Margin</label>
+                    <span class="range-badge" id="qrMarginBadge">4 modules</span>
+                  </div>
+                  <div class="range-wrap">
+                    <input type="range" id="qrMarginRange" min="2" max="8" step="1" value="4">
+                  </div>
+                </div>
+
+                <div class="custom-footer">
+                  <p class="field-hint" style="max-width: 390px;">
+                    Unusual colors, transparency, or tight margins can reduce scan reliability. Always test across multiple devices.
+                  </p>
+                  <button type="button" class="btn btn-secondary btn-sm" id="resetStyleBtn">Reset Styles</button>
+                </div>
+              </div>
+            </details>
+
+            <p class="studio-privacy-line">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              <span>Generated locally in your browser — nothing you type is uploaded or stored.</span>
+            </p>
+          </div>
+
+          <!-- Right Card: Live Preview -->
+          <aside class="card preview-card" id="previewCard" aria-labelledby="previewHeading">
+            <div class="preview-header">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+                <path d="M14 14h3v3h-3zM20 14v3M14 20h6"/>
+              </svg>
+              <h3 id="previewHeading">Live Preview</h3>
+            </div>
+
+            <div class="preview-stage" id="previewStage">
+              <div class="preview-placeholder" id="previewPlaceholder">
+                <div class="placeholder-qr-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+                    <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+                    <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+                    <path d="M14 14h3v3h-3zM20 14v3M14 20h6"/>
+                  </svg>
+                </div>
+                <strong style="color: var(--ink-900); font-size:0.95rem;">Preview ready</strong>
+                <span style="font-size: 0.82rem;">Enter details &amp; click <strong>Generate</strong>.</span>
+              </div>
+
+              <div class="preview-canvas-wrap" id="previewCanvasWrap" hidden>
+                <canvas id="qrCanvas" width="512" height="512" role="img" aria-label="Generated QR code preview"></canvas>
+              </div>
+            </div>
+
+            <div class="preview-meta" id="previewMeta" hidden>
+              <span class="meta-badge" id="metaType">Website URL</span>
+              <span class="meta-badge" id="metaSize">512 × 512 px</span>
+              <span class="meta-badge" id="metaEcc">ECC M</span>
+            </div>
+
+            <div class="multipart-nav" id="multiPartNav" aria-label="Multi-part QR code navigation" hidden>
+              <div class="multipart-row">
+                <button type="button" class="btn btn-secondary btn-sm" id="prevPartBtn">← Prev</button>
+                <span class="multipart-label" id="partLabel">Part 1 of 2</span>
+                <button type="button" class="btn btn-secondary btn-sm" id="nextPartBtn">Next →</button>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm btn-block" id="downloadAllPartsBtn">Download All Parts (PNG)</button>
+              <p class="multipart-note">Standard single QR codes cap at 2,953 UTF-8 bytes. Scan these numbered parts in order.</p>
+            </div>
+
+            <div class="alert alert-success" id="previewStatus" role="status" aria-live="polite" hidden></div>
+
+            <div class="download-grid">
+              <button type="button" class="btn btn-primary btn-generate btn-block" id="downloadPngBtn" disabled>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                <span>Download PNG</span>
+              </button>
+
+              <div class="download-secondary-row">
+                <button type="button" class="btn btn-secondary btn-sm" id="downloadSvgBtn" disabled>SVG</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="copyImageBtn" disabled>Copy</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="shareQrBtn" disabled>Share</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="resetAllBtn">Reset</button>
+              </div>
+            </div>
+
+            <p class="field-hint" id="shareSupportNote" style="text-align:center;" hidden></p>
+
+            <details class="encoded-details" id="encodedDetails" hidden>
+              <summary>Inspect encoded content</summary>
+              <p class="field-hint" id="encodedPrivacyHint" style="margin-top:6px;" hidden>
+                Wi-Fi password is masked below for privacy. The generated QR code contains the actual password.
+              </p>
+              <pre class="encoded-code" id="encodedCode"></pre>
+            </details>
+
+            <p class="preview-disclaimer">
+              Always test your QR code with multiple devices before printing or sharing.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlight 4-Card Strip (Exact match to reference bottom cards!) -->
+    <section class="highlight-strip" aria-label="Core highlights">
+      <div class="container">
+        <div class="highlight-grid">
+          <div class="highlight-card">
+            <span class="pastel-icon p-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>
+            </span>
+            <div>
+              <h3>Free to Use</h3>
+              <p>Create QR codes at no cost, anytime you need.</p>
+            </div>
+          </div>
+
+          <div class="highlight-card">
+            <span class="pastel-icon p-pink" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".8" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".8" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".8" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".8" fill="currentColor"/><path d="M12 2a10 10 0 0 0 0 20c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6h2a5.5 5.5 0 0 0 5.5-5.5C21.9 6 17.5 2 12 2z"/></svg>
+            </span>
+            <div>
+              <h3>Custom Colors</h3>
+              <p>Style QR codes with your brand colors &amp; contrast checks.</p>
+            </div>
+          </div>
+
+          <div class="highlight-card">
+            <span class="pastel-icon p-sky" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            </span>
+            <div>
+              <h3>Instant Download</h3>
+              <p>Save crisp PNG (up to 2048 px) or vector SVG files.</p>
+            </div>
+          </div>
+
+          <div class="highlight-card">
+            <span class="pastel-icon p-mint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <div>
+              <h3>No Sign Up</h3>
+              <p>Start generating immediately — no account needed.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QR Types Showcase -->
+    <section class="section section-white" id="qr-types" aria-labelledby="qr-types-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">10 QR Code Formats</span>
+          <h2 class="section-title" id="qr-types-heading">Choose the Right QR Code Type</h2>
+          <p class="section-subtitle">Click any card to jump directly into the generator with the right fields ready.</p>
+        </div>
+        <div class="types-grid" id="typesShowcaseGrid"></div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section section-lavender" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Why Avezom QR</span>
+          <h2 class="section-title" id="features-heading">Built for Simplicity, Quality &amp; Privacy</h2>
+          <p class="section-subtitle">Everything you need to create clean, reliable static QR codes without clutter or tracking.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="pastel-icon p-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </span>
+            <h3>Free to Use</h3>
+            <p>Generate and download static QR codes at no cost for personal, educational, or business projects.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="pastel-icon p-violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg>
+            </span>
+            <h3>No Signup Required</h3>
+            <p>Open the page and start creating right away. No accounts, logins, or email addresses needed.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="pastel-icon p-pink" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".7" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".7" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".7" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".7" fill="currentColor"/><path d="M12 2a10 10 0 0 0 0 20c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6h2a5.5 5.5 0 0 0 5.5-5.5C21.9 6 17.5 2 12 2z"/></svg>
+            </span>
+            <h3>Custom QR Colors</h3>
+            <p>Pick colors directly from glossy swatches or custom hex inputs with live WCAG contrast warnings.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="pastel-icon p-sky" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            </span>
+            <h3>High-Quality PNG Download</h3>
+            <p>Export pixel-aligned PNG files from 256 px up to 2048 px, plus scalable vector SVG downloads.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="pastel-icon p-mint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </span>
+            <h3>Multiple QR Types</h3>
+            <p>Create codes for URLs, text, Wi-Fi, vCards, email, phone, SMS, WhatsApp, locations, and events.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="pastel-icon p-indigo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+            </span>
+            <h3>Works on Mobile</h3>
+            <p>Responsive layout with touch-friendly tabs and crisp previews across phones, tablets, and desktops.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="pastel-icon p-teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3>Browser-Based Generation</h3>
+            <p>Rendered locally with bundled JavaScript — Wi-Fi passwords and contacts never leave your device.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="pastel-icon p-orange" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>
+            </span>
+            <h3>Fast and Easy to Use</h3>
+            <p>Instant style updates, auto-ECC fallback, and multi-part splitting for extra-long plain text.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-white" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Simple Workflow</span>
+          <h2 class="section-title" id="how-heading">How It Works</h2>
+          <p class="section-subtitle">Create a ready-to-share QR code in four straightforward steps.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number" aria-hidden="true">1</div>
+            <h3>Choose a QR Type</h3>
+            <p>Select Website, Text, Wi-Fi, Contact, Email, Phone, SMS, WhatsApp, Location, or Event.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number" aria-hidden="true">2</div>
+            <h3>Enter Information</h3>
+            <p>Fill in the fields. Built-in validation checks URLs, emails, coordinates, and event dates.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number" aria-hidden="true">3</div>
+            <h3>Customize Colors &amp; Size</h3>
+            <p>Click a glossy color swatch and size pill, or open More Options for hex colors, ECC, and margins.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number" aria-hidden="true">4</div>
+            <h3>Generate, Test &amp; Download</h3>
+            <p>Generate, scan the Live Preview with your phone camera, and save as PNG or SVG.</p>
+          </div>
+        </div>
+
+        <div class="steps-note" role="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 17.6A1.8 1.8 0 0 0 4 20.3h16a1.8 1.8 0 0 0 1.6-2.7L13.7 3.9a1.9 1.9 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+          <span>Test your QR code with multiple devices before printing or sharing.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-lavender" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Helpful Answers</span>
+          <h2 class="section-title" id="faq-heading">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Straightforward answers about static QR codes, capacity, privacy, and scanning.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a1"><span>What is a QR code?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a1" hidden><p>A QR (Quick Response) code is a two-dimensional barcode that stores information—such as a web link, Wi-Fi details, plain text, or a contact card—inside a grid of squares. Most modern smartphone cameras and scanner apps read them directly.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a2"><span>How do I create a QR code?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a2" hidden><p>Select a QR type in the generator, enter your information, pick colors and size, and click <strong>Generate QR Code</strong>. Scan the preview to verify it works, then download it as PNG or SVG.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a3"><span>Is Avezom QR free to use?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a3" hidden><p>Yes. Avezom QR is completely free to use for creating and downloading static QR codes in PNG and SVG formats.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a4"><span>Do I need to create an account?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a4" hidden><p>No. There is no signup, login, or dashboard. You can generate and download QR codes immediately.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a5"><span>Do static QR codes expire?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a5" hidden><p>A static QR code does not expire by itself because your data is encoded directly inside the pattern. However, any linked website, phone number, or external service can still change or become unavailable.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a6"><span>Can I create a Wi-Fi QR code?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a6" hidden><p>Yes. Open the Wi-Fi tab, type your SSID, choose WPA/WPA2/WPA3, WEP, or Open, add your password if needed, and mark whether the network is hidden. Automatic Wi-Fi joining depends on the scanning device.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a7"><span>Can I change the QR code color?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a7" hidden><p>Yes. Pick any glossy color swatch or open <em>More Options</em> to set custom hex colors. Keep dark modules on a light background and check the contrast pill for best scan reliability.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a8"><span>Why is my QR code not scanning?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a8" hidden><p>Common causes include low contrast, inverted colors, transparency over a dark/busy surface, a margin under 4 modules, dense data printed too small, or glossy glare. Try black or dark purple on white with a 4-module margin.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a9"><span>Is my information sent to a server?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a9" hidden><p>No. QR generation happens completely inside your browser using a locally bundled library. Nothing you enter is uploaded to a server, stored in cookies/localStorage, or tracked with analytics.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a10"><span>Can I use the QR code for business?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a10" hidden><p>Yes. Use generated codes on menus, packaging, flyers, signage, and business cards. Always test a printed proof across several phones before full production.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a11"><span>What is the difference between PNG and SVG?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a11" hidden><p>PNG is a pixel-based image great for web, documents, and everyday sharing (up to 2048 × 2048 px). SVG is a scalable vector graphic that stays razor-sharp at any print size.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a12"><span>Can I edit the destination after creating the QR code?</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+            <div class="faq-answer" id="faq-a12" hidden><p>No. Static QR codes encode data directly into their visual pattern, so they cannot be edited once generated. If your link or details change, create a new code.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="Avezom QR Home">
+            <img class="brand-mark" src="assets/icons/avezom-qr-logo.svg" alt="" width="40" height="40">
+            <span class="brand-text">Avezom <span>QR</span></span>
+          </a>
+          <p class="footer-desc">
+            A free, privacy-friendly static QR code generator that runs locally inside your browser with no account required.
+          </p>
+          <a class="footer-parent-link" href="https://avezom.com" target="_blank" rel="noopener noreferrer">
+            <span>Visit Avezom.com</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg>
+          </a>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#generator">QR Generator</a></li>
+            <li><a href="#qr-types">QR Types</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">QR Types</h3>
+          <ul class="footer-links">
+            <li><a href="#type-website" data-select-qr-type="website">Website URL</a></li>
+            <li><a href="#type-text" data-select-qr-type="text">Plain Text</a></li>
+            <li><a href="#type-wifi" data-select-qr-type="wifi">Wi-Fi</a></li>
+            <li><a href="#type-vcard" data-select-qr-type="vcard">Contact / vCard</a></li>
+            <li><a href="#type-email" data-select-qr-type="email">Email</a></li>
+            <li><a href="#type-phone" data-select-qr-type="phone">Phone</a></li>
+            <li><a href="#type-sms" data-select-qr-type="sms">SMS</a></li>
+            <li><a href="#type-whatsapp" data-select-qr-type="whatsapp">WhatsApp</a></li>
+            <li><a href="#type-location" data-select-qr-type="location">Location</a></li>
+            <li><a href="#type-calendar" data-select-qr-type="calendar">Calendar Event</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Legal &amp; Info</h3>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin:0;">&copy; <span class="current-year">2026</span> Avezom QR. Part of <a href="https://avezom.com" target="_blank" rel="noopener noreferrer" style="color: var(--yellow-300);">Avezom</a>.</p>
+        <p class="footer-trademark">QR Code is a registered trademark of DENSO WAVE INCORPORATED.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="vendor/qrcode.js" defer></script>
+  <script src="vendor/qrcode_UTF8.js" defer></script>
+  <script src="js/qr-types.js" defer></script>
+  <script src="js/qr-generator.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
