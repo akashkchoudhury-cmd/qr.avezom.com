@@ -1,6 +1,8 @@
 # Avezom QR — Free Online QR Code Generator
 
-Production-ready, responsive, privacy-first static QR Code Generator built for **Avezom QR** (`https://qr.avezom.com`, part of [Avezom](https://avezom.com)).
+**Live Demo:** [https://akashkchoudhury-cmd.github.io/qr.avezom.com/](https://akashkchoudhury-cmd.github.io/qr.avezom.com/) · **Production Domain:** `https://qr.avezom.com` · **License:** [MIT](LICENSE)
+
+Production-ready, responsive, privacy-first static QR Code Generator built for **Avezom QR** (part of [Avezom](https://avezom.com)).
 
 All QR code generation happens **locally in the user's browser** using a locally bundled open-source JavaScript library (`qrcode-generator` v1.4.4, MIT License). No backend, database, user accounts, cookies, analytics, `localStorage`, external font CDNs, or third-party QR APIs are used.
 
@@ -184,6 +186,14 @@ server {
 
 The full MIT license text is bundled in `vendor/qrcode-generator.LICENSE`.  
 “QR Code” is a registered trademark of **DENSO WAVE INCORPORATED**.
+
+---
+
+## Contributing & License
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request or issue.
+
+This project is open-source under the [MIT License](LICENSE).
 
 ---
 
